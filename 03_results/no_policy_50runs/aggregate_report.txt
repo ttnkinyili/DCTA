@@ -1,0 +1,56 @@
+AGGREGATE REPORT: no_policy (n=50 runs)
+================================================================================
+
+Scenario: corporate_office
+  Ground Truth: Full Access
+  Mean Trust (step 29): 1.0000 ± 0.0000
+  Mean Accuracy:        1.0000 ± 0.0000
+  Mean FPR:             0.0000 ± 0.0000
+  Mean Tier Transitions: 0.0 ± 0.0
+  Mean Convergence Step: 0.0 ± 0.0
+----------------------------------------
+Scenario: remote_vpn
+  Ground Truth: Full Access
+  Mean Trust (step 29): 1.0000 ± 0.0000
+  Mean Accuracy:        1.0000 ± 0.0000
+  Mean FPR:             0.0000 ± 0.0000
+  Mean Tier Transitions: 0.0 ± 0.0
+  Mean Convergence Step: 0.0 ± 0.0
+----------------------------------------
+Scenario: public_wifi
+  Ground Truth: Limited Access
+  Mean Trust (step 29): 1.0000 ± 0.0000
+  Mean Accuracy:        0.0000 ± 0.0000
+  Mean FPR:             0.0000 ± 0.0000
+  Mean Tier Transitions: 0.0 ± 0.0
+  Mean Convergence Step: 0.0 ± 0.0
+----------------------------------------
+Scenario: byod
+  Ground Truth: Limited Access
+  Mean Trust (step 29): 1.0000 ± 0.0000
+  Mean Accuracy:        0.0000 ± 0.0000
+  Mean FPR:             0.0000 ± 0.0000
+  Mean Tier Transitions: 0.0 ± 0.0
+  Mean Convergence Step: 0.0 ± 0.0
+----------------------------------------
+Scenario: compromised
+  Ground Truth: No Access
+  Mean Trust (step 29): 1.0000 ± 0.0000
+  Mean Accuracy:        0.0000 ± 0.0000
+  Mean FPR:             1.0000 ± 0.0000
+  Mean Tier Transitions: 0.0 ± 0.0
+  Mean Convergence Step: 0.0 ± 0.0
+----------------------------------------
+Scenario: untrusted_device_geofence
+  Ground Truth: No Access
+  Mean Trust (step 29): 1.0000 ± 0.0000
+  Mean Accuracy:        0.0000 ± 0.0000
+  Mean FPR:             1.0000 ± 0.0000
+  Mean Tier Transitions: 0.0 ± 0.0
+  Mean Convergence Step: 0.0 ± 0.0
+----------------------------------------
+
+OVERALL (no_policy)
+  Mean Accuracy:  0.3333 ± 0.4722
+  Mean FPR:       0.3333 ± 0.4722
+  Mean Transitions: 0.0 ± 0.0

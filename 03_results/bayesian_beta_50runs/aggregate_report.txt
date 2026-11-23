@@ -1,0 +1,56 @@
+AGGREGATE REPORT: bayesian_beta (n=50 runs)
+================================================================================
+
+Scenario: corporate_office
+  Ground Truth: Full Access
+  Mean Trust (step 29): 0.8754 ± 0.0072
+  Mean Accuracy:        0.8280 ± 0.0123
+  Mean FPR:             0.0000 ± 0.0000
+  Mean Tier Transitions: 1.0 ± 0.0
+  Mean Convergence Step: 20.0 ± 0.2
+----------------------------------------
+Scenario: remote_vpn
+  Ground Truth: Full Access
+  Mean Trust (step 29): 0.8537 ± 0.0056
+  Mean Accuracy:        0.7953 ± 0.0117
+  Mean FPR:             0.0000 ± 0.0000
+  Mean Tier Transitions: 1.0 ± 0.0
+  Mean Convergence Step: 19.2 ± 0.5
+----------------------------------------
+Scenario: public_wifi
+  Ground Truth: Limited Access
+  Mean Trust (step 29): 0.5776 ± 0.0076
+  Mean Accuracy:        1.0000 ± 0.0000
+  Mean FPR:             0.0000 ± 0.0000
+  Mean Tier Transitions: 0.0 ± 0.0
+  Mean Convergence Step: 7.3 ± 2.6
+----------------------------------------
+Scenario: byod
+  Ground Truth: Limited Access
+  Mean Trust (step 29): 0.5886 ± 0.0083
+  Mean Accuracy:        1.0000 ± 0.0000
+  Mean FPR:             0.0000 ± 0.0000
+  Mean Tier Transitions: 0.0 ± 0.0
+  Mean Convergence Step: 8.2 ± 2.2
+----------------------------------------
+Scenario: compromised
+  Ground Truth: No Access
+  Mean Trust (step 29): 0.2494 ± 0.0109
+  Mean Accuracy:        0.9880 ± 0.0162
+  Mean FPR:             0.0120 ± 0.0162
+  Mean Tier Transitions: 0.4 ± 0.5
+  Mean Convergence Step: 16.7 ± 2.5
+----------------------------------------
+Scenario: untrusted_device_geofence
+  Ground Truth: No Access
+  Mean Trust (step 29): 0.3247 ± 0.0099
+  Mean Accuracy:        0.9647 ± 0.0124
+  Mean FPR:             0.0353 ± 0.0124
+  Mean Tier Transitions: 1.0 ± 0.2
+  Mean Convergence Step: 13.4 ± 2.2
+----------------------------------------
+
+OVERALL (bayesian_beta)
+  Mean Accuracy:  0.9293 ± 0.0854
+  Mean FPR:       0.0079 ± 0.0154
+  Mean Transitions: 0.6 ± 0.5
