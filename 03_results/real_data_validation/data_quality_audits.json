@@ -1,0 +1,45 @@
+[
+  {
+    "dataset": "hikari2021",
+    "rows": 555278,
+    "cols": 92,
+    "missing_cells": 555278,
+    "label_positive": 37696,
+    "label_negative": 517582,
+    "prevalence": 0.06788671620341523,
+    "unique_entities": 2899
+  },
+  {
+    "dataset": "ton_iot_network",
+    "rows": 211043,
+    "cols": 52,
+    "missing_cells": 211043,
+    "label_positive": 161043,
+    "label_negative": 50000,
+    "prevalence": 0.7630814573333397,
+    "unique_entities": 51
+  },
+  {
+    "dataset": "unsw_nb15_4",
+    "rows": 440044,
+    "cols": 52,
+    "missing_cells": 839896,
+    "label_positive": 88894,
+    "label_negative": 351150,
+    "prevalence": 0.20201161702011616,
+    "unique_entities": 38,
+    "ts_min": 1424249984.0,
+    "ts_max": 1424262068.0,
+    "ts_span_sec": 12084.0,
+    "ts_non_null": 440044
+  },
+  {
+    "dataset": "edge_iiotset_test",
+    "rows": 381935,
+    "cols": 101,
+    "missing_cells": 381935,
+    "label_positive": 108962,
+    "label_negative": 272973,
+    "prevalence": 0.2852893817010748
+  }
+]

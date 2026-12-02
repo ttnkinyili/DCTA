@@ -1,0 +1,27 @@
+dataset_id,trust_domain,scenario,coverage_code,supporting_fields
+hikari2021,Network,corporate_office,D,"flow_pkts_per_sec, flow_SYN_flag_count, flow_RST_flag_count, flow_iat.avg"
+hikari2021,Network,remote_vpn,R,"Encrypted HTTPS/TLS flows (originh, responp=443, fwd_pkts_tot, bwd_pkts_tot)"
+hikari2021,Network,public_wifi,U,No 802.11/wireless telemetry
+hikari2021,Network,compromised,D,"Label=1 (Probing, Bruteforce, Bruteforce-XML, XMRIGCC CryptoMiner)"
+hikari2021,Data,all_applicable,R,"payload_bytes_per_second, fwd_pkts_payload.avg, bwd_pkts_payload.avg, down_up_ratio"
+hikari2021,Application,all_applicable,R,"flow_duration, fwd_PSH_flag_count, bwd_PSH_flag_count, active.avg, idle.avg"
+hikari2021,Device,all_applicable,U,No endpoint MDM/EDR or OS posture telemetry
+hikari2021,Identity,all_applicable,U,No user/IAM authentication telemetry
+ton_iot_network,Network,corporate_office,D,"proto, duration, src_bytes, dst_bytes, conn_state, missed_bytes"
+ton_iot_network,Network,compromised,D,"label=1 (backdoor, ddos, dos, injection, password, ransomware, scanning, xss, mitm)"
+ton_iot_network,Data,all_applicable,R,"ssl_established, ssl_resumed, ssl_version, missed_bytes"
+ton_iot_network,Application,all_applicable,R,"service, dns_rcode, dns_rejected, http_status_code, weird_notice"
+ton_iot_network,Device,byod,U,No MDM/OS compliance in train_test_network.csv
+ton_iot_network,Identity,all_applicable,U,No IAM/user fields
+unsw_nb15_4,Network,corporate_office,D,"Stime, Ltime, dur, Sload, Dload, sloss, dloss, Sjit, Djit, tcprtt"
+unsw_nb15_4,Network,compromised,D,"Label=1 (Generic, Exploits, Fuzzers, DoS, Reconnaissance, Analysis, Backdoor, Shellcode, Worms)"
+unsw_nb15_4,Data,all_applicable,R,"sbytes, dbytes, smeansz, dmeansz, sloss, dloss"
+unsw_nb15_4,Application,all_applicable,R,"service, is_ftp_login, ct_ftp_cmd, ct_flw_http_mthd, trans_depth, ct_srv_src"
+unsw_nb15_4,Device,all_applicable,R,"sttl, dttl, swin, dwin (OS/TCP stack fingerprint proxy only)"
+unsw_nb15_4,Identity,all_applicable,U,No IAM/user fields
+edge_iiotset_test,Network,byod,R,"tcp.connection.rst, tcp.connection.syn, udp.time_delta, icmp.seq_le"
+edge_iiotset_test,Application,compromised,R,"mqtt.hdrflags, mbtcp.len, dns.retransmission (excluding HTTP shortcut strings)"
+edge_iiotset_test,Device,all_applicable,U,No device posture
+edge_iiotset_test,Identity,all_applicable,U,No user/IAM
+controlled_testbed_sim,Identity,untrusted_device_geofence,S,Synthetic/testbed context (no public dataset has IAM geofence + MDM)
+controlled_testbed_sim,Device,byod,S,Controlled multi-domain composition / testbed posture

@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-11-30T14:58:00+03:00",
+  "datasets": [
+    {
+      "dataset_id": "hikari2021",
+      "name": "HIKARI-2021 (Encrypted Network Traffic)",
+      "status": "ACQUIRED_AND_VERIFIED",
+      "authoritative_ref": "Ferriyan et al. (2021), Applied Sciences 11(17):7868, DOI: 10.3390/app11177868",
+      "source_url": "https://zenodo.org/api/records/5199540/files/ALLFLOWMETER_HIKARI2021.csv.zip/content",
+      "local_file": "/Users/airm4/Desktop/DCTA/08_datasets/hikari2021/ALLFLOWMETER_HIKARI2021.csv",
+      "sha256": "fddcf2a9fe496ed5a2306df4586f7029e2d4150b0fe7ad70337d5d63e61c645f",
+      "rows": 555278,
+      "columns": 88,
+      "entity_id_field": "originh (2899 unique source IPs)",
+      "timestamp_field": null,
+      "temporal_support": "Session/flow-ordered only; no absolute epoch timestamps",
+      "labels": {
+        "benign_or_background": 517582,
+        "attack": 37696
+      },
+      "attack_categories": [
+        "Probing",
+        "Bruteforce",
+        "Bruteforce-XML",
+        "XMRIGCC CryptoMiner"
+      ],
+      "missing_values": 0,
+      "duplicate_feature_rows": 25685,
+      "eligibility": "ELIGIBLE_PRIMARY_STATIC_AND_SEQUENCE"
+    },
+    {
+      "dataset_id": "ton_iot_network",
+      "name": "TON_IoT Network Dataset (train_test_network)",
+      "status": "ACQUIRED_AND_VERIFIED",
+      "authoritative_ref": "Moustafa (2021), IEEE Access, DOI: 10.1109/ACCESS.2020.3022862",
+      "source_url": "https://huggingface.co/datasets/codymlewis/TON_IoT_network/resolve/main/train_test_network.csv",
+      "local_file": "/Users/airm4/Desktop/DCTA/08_datasets/ton_iot/train_test_network.csv",
+      "sha256": "26ddc513552de36de6428b2e578efaed2b57504c716dfba847cc0109a64e1974",
+      "rows": 211043,
+      "columns": 44,
+      "entity_id_field": "src_ip (51 unique hosts)",
+      "timestamp_field": null,
+      "temporal_support": "None (static flow records; unsuitable for longitudinal decay claims)",
+      "labels": {
+        "normal": 50000,
+        "attack": 161043
+      },
+      "attack_categories": [
+        "backdoor",
+        "ddos",
+        "dos",
+        "injection",
+        "password",
+        "ransomware",
+        "scanning",
+        "xss",
+        "mitm"
+      ],
+      "missing_values": 0,
+      "duplicate_rows": 20569,
+      "eligibility": "ELIGIBLE_PRIMARY_STATIC_FUSION"
+    },
+    {
+      "dataset_id": "unsw_nb15_4",
+      "name": "UNSW-NB15 Part 4 (Timestamped Argus/Bro Flows)",
+      "status": "ACQUIRED_AND_VERIFIED",
+      "authoritative_ref": "Moustafa & Slay (2015), MilCIS, DOI: 10.1109/milcis.2015.7348942",
+      "source_url": "https://zenodo.org/api/records/10140548/files/UNSW-NB15_4.csv/content",
+      "local_file": "/Users/airm4/Desktop/DCTA/08_datasets/unsw_nb15/UNSW-NB15_4.csv",
+      "sha256": "cdf563692d51d405541dd659ddcdad9fa01f001f05fe9fc4b67f00ca12fbc96a",
+      "rows": 440044,
+      "columns": 49,
+      "entity_id_field": "srcip (38 unique hosts)",
+      "timestamp_field": "Stime, Ltime (Unix epoch seconds; span 12,084s = 3.36h)",
+      "temporal_support": "FULL_LONGITUDINAL_EPOCH_BINNING (10s, 30s, 60s, 300s)",
+      "labels": {
+        "normal": 351150,
+        "attack": 88894
+      },
+      "attack_categories": [
+        "Generic",
+        "Exploits",
+        "Fuzzers",
+        "DoS",
+        "Reconnaissance",
+        "Analysis",
+        "Backdoor",
+        "Shellcode",
+        "Worms"
+      ],
+      "quality_notes": "attack_cat contains leading/trailing whitespace requiring .str.strip()",
+      "eligibility": "ELIGIBLE_PRIMARY_LONGITUDINAL_AND_STATIC"
+    },
+    {
+      "dataset_id": "edge_iiotset_test",
+      "name": "Edge-IIoTset (Preprocessed IoT/IIoT Test Split)",
+      "status": "ACQUIRED_AND_VERIFIED",
+      "authoritative_ref": "Ferrag et al. (2022), IEEE Access, DOI: 10.1109/ACCESS.2022.3165809",
+      "source_url": "https://huggingface.co/datasets/RonaldoMPF/Edge-IIoTset/resolve/main/test.csv",
+      "local_file": "/Users/airm4/Desktop/DCTA/08_datasets/edge_iiotset/test.csv",
+      "sha256": "d1a0b5429fe092d415e5d042b08ed54360103a12798e46f39aed1f915cb65eef",
+      "rows": 381935,
+      "columns": 97,
+      "entity_id_field": null,
+      "timestamp_field": null,
+      "temporal_support": "None",
+      "labels": {
+        "normal": 272973,
+        "attack": 108962
+      },
+      "quality_notes": "Lacks entity IDs and timestamps; contains one-hot HTTP payload shortcut features",
+      "eligibility": "AUXILIARY_STATIC_IOT_ONLY (shortcut columns excluded)"
+    },
+    {
+      "dataset_id": "lanl_2015",
+      "name": "LANL Multi-Source Cyber Security Events (2015)",
+      "status": "BLOCKED_NOT_ACQUIRED",
+      "reason": "Direct HTTP download returned 404 on csr.lanl.gov/data/cyber1/redteam.txt.gz; requires interactive browser portal/license agreement",
+      "eligibility": "UNAVAILABLE_IN_CURRENT_RUN"
+    },
+    {
+      "dataset_id": "darpa_optc",
+      "name": "DARPA Operationally Transparent Cyber (OpTC)",
+      "status": "EXCLUDED_INFEASIBLE",
+      "reason": "Exceeds 1 TB raw eCAR JSON volume; infeasible for local workstation processing",
+      "eligibility": "EXCLUDED_STORAGE_CONSTRAINT"
+    },
+    {
+      "dataset_id": "cse_cic_ids2018",
+      "name": "CSE-CIC-IDS2018",
+      "status": "EXCLUDED_QUALITY",
+      "reason": "Documented CICFlowMeter-V3 flow-termination and labeling defects (Engelen et al., 2021); superseded by HIKARI-2021 and UNSW-NB15",
+      "eligibility": "EXCLUDED_DATA_QUALITY"
+    }
+  ]
+}
