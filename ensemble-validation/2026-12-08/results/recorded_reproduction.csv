@@ -1,0 +1,16 @@
+file,metric,rows,matched,max_abs_difference,rows_differing_above_1e-9
+track_a_50runs_raw.csv,auroc,2200,2200,0.13076023391812874,717
+track_a_50runs_raw.csv,balanced_accuracy,2200,2200,0.1445299657626093,529
+track_a_50runs_raw.csv,fpr_deny,2200,2200,0.0415162454873646,87
+track_a_50runs_raw.csv,fpr_restricted,2200,2200,0.06678700361010825,525
+track_a_50runs_raw.csv,flapping_per_100,2200,2200,13.021702838063437,508
+track_b_lodo_pooled_50runs.csv,auroc,450,450,0.18888114453411597,300
+track_b_lodo_pooled_50runs.csv,balanced_accuracy,450,450,0.19196388710654028,252
+track_b_lodo_pooled_50runs.csv,fpr_deny,450,450,1.8843646191700134e-05,3
+track_b_lodo_pooled_50runs.csv,fpr_restricted,450,450,0.0635216361623806,252
+track_b_lodo_pooled_50runs.csv,flapping_per_100,450,450,7.679465776293831,216
+track_c_scenarios_50runs.csv,auroc,1800,1800,0.16166666666666685,292
+track_c_scenarios_50runs.csv,balanced_accuracy,1800,1800,0.2833333333333334,506
+track_c_scenarios_50runs.csv,fpr_deny,1800,1800,0.0,0
+track_c_scenarios_50runs.csv,fpr_restricted,1800,1800,0.16666666666666674,500
+track_c_scenarios_50runs.csv,flapping_per_100,1800,1800,21.348314606741575,418
